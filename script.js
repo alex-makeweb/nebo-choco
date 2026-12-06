@@ -57,4 +57,63 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // 3. Интерактив модального окна для фотографий разрезов
+    const modal = document.getElementById('image-modal');
+    const modalImg = document.getElementById('modal-img');
+    const modalClose = document.getElementById('modal-close');
+    const fillingImages = document.querySelectorAll('.filling-img');
+
+    if (modal && modalImg && modalClose) {
+        fillingImages.forEach(img => {
+            img.addEventListener('click', () => {
+                modalImg.src = img.src;
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        const closeModal = () => {
+            modal.style.display = 'none';
+            modalImg.src = '';
+            document.body.style.overflow = '';
+        };
+
+        modalClose.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.style.display === 'flex') {
+                closeModal();
+            }
+        });
+    }
+
+    // 4. Меню выбора мессенджеров для кнопок «Написать»
+    const dropdownWrappers = document.querySelectorAll('.messenger-dropdown-wrapper');
+
+    dropdownWrappers.forEach(wrapper => {
+        const toggleBtn = wrapper.querySelector('.btn-messenger-toggle');
+        if (toggleBtn) {
+            toggleBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                // Закрыть остальные
+                dropdownWrappers.forEach(w => {
+                    if (w !== wrapper) w.classList.remove('active');
+                });
+                wrapper.classList.toggle('active');
+            });
+        }
+    });
+
+    document.addEventListener('click', () => {
+        dropdownWrappers.forEach(wrapper => {
+            wrapper.classList.remove('active');
+        });
+    });
 });
+
