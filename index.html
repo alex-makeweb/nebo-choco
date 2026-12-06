@@ -10,7 +10,15 @@
     <header class="header">
         <div class="container header-container">
             <a href="#" class="logo-link"><img src="logo.png" alt="Небо в шоколаде" class="logo-img"></a>
-            <a href="https://t.me" target="_blank" class="btn btn-telegram">Написать в Telegram</a>
+            <div class="messenger-dropdown-wrapper">
+                <button class="btn btn-messenger-toggle">Написать</button>
+                <div class="messenger-menu">
+                    <a href="https://t.me/nebo_vshokolade" target="_blank" rel="noopener noreferrer" class="messenger-option messenger-telegram">Telegram</a>
+                    <a href="https://wa.me/79990830380" target="_blank" rel="noopener noreferrer"class="messenger-option messenger-whatsapp">WhatsApp</a>
+                    <a href="https://max.ru" target="_blank" rel="noopener noreferrer" class="messenger-option messenger-max">Max</a>
+                    <a href="https://www.instagram.com/nebo.v.shokolade?dmpr=MnV3Z3F5YXg1c3hv" target="_blank" rel="noopener noreferrer"class="messenger-option messenger-instagram">Instagram</a>
+                </div>
+            </div>
         </div>
     </header>
 
@@ -19,7 +27,15 @@
             <div class="hero-content">
                 <h1 class="hero-title">Кондитерская «Небо в шоколаде»</h1>
                 <p class="hero-slogan">Авторские бенто-торты, изысканные десерты и большие торты на заказ с доставкой.</p>
-                <a href="https://t.me" target="_blank" class="btn btn-telegram btn-lg">Написать в Telegram</a>
+                <div class="messenger-dropdown-wrapper" style="display: inline-block;">
+                    <button class="btn btn-messenger-toggle btn-lg">Написать</button>
+                    <div class="messenger-menu">
+                        <a href="https://t.me/nebo_vshokolade" target="_blank" rel="noopener noreferrer" class="messenger-option messenger-telegram">Telegram</a>
+                        <a href="https://wa.me/79990830380" target="_blank" rel="noopener noreferrer"class="messenger-option messenger-whatsapp">WhatsApp</a>
+                        <a href="https://l.instagram.com/?u=https%3A%2F%2Fmax.ru%2Fu%2Ff9LHodD0cOIOhQcsEf7UpL7IagBp1c_oSCXcnXZKDPmiTlO2-GmJKPxjKDs&e=AUCvG4tqmIAPvQucfyPw1WVQyWxOiY9JlVnH07TaO5GcUJoLKBBeaBZk0yxlKtjBXAROCjI2ehv8FwyytqcG95VbgCy_fNuHo7FtFVZkSBWGi405svSAnAZIXWkXuuyrQ2OjhmbjlpN7iJ-GQ6ofyg" target="_blank" rel="noopener noreferrer" class="messenger-option messenger-max">Max</a>
+                        <a href="https://www.instagram.com/direct/t/17843030423676228/" target="_blank" rel="noopener noreferrer"class="messenger-option messenger-instagram">Instagram</a>
+                    </div>
+                </div>
             </div>
             <div class="nav-cards-grid">
                 <a href="#bento-section" class="nav-card">
@@ -53,28 +69,29 @@
         <!-- БЛОК 1 -->
         <section id="bento-section" class="catalog-section">
             <div class="section-header">
-                <span class="section-tag">Блок 1</span>
                 <h2>Бенто-торты и наборы</h2>
-                <p class="section-sub">Свечка, деревянная ложечка и упаковка в комплекте к каждому бенто.</p>
             </div>
             <div class="pricing-cards-grid">
                 <div class="price-card">
                     <h3>Бенто 350 г</h3>
+                    <div class="card-badge">Свечка, спичка, чиркало, ложечка в комплекте</div>
                     <p class="card-size-info">Ø 10,5 см</p>
                     <ul class="price-list">
                         <li><span>Надпись (до 3 цветов)</span> <strong>1400 ₽</strong></li>
                         <li><span>Печать / простой рисунок</span> <strong>1500 ₽</strong></li>
                         <li><span>Сложный рисунок</span> <strong>1650 ₽</strong></li>
-                        <li><span>Детальный многоцветный</span> <strong>1900 ₽</strong></li>
+                        <li><span>Детальный многоцветный</span> <strong>от 1900 ₽</strong></li>
                     </ul>
                 </div>
                 <div class="price-card">
                     <h3>Бенто 500 г</h3>
+                    <div class="card-badge">Свечка, спичка, чиркало в комплекте</div>
                     <p class="card-size-info">Ø 12,5 см</p>
                     <ul class="price-list">
                         <li><span>Надпись</span> <strong>1800 ₽</strong></li>
                         <li><span>Печать / простой рисунок</span> <strong>1900 ₽</strong></li>
-                        <li><span>Сложный рисунок, топпер, ягоды, цветы</span> <strong>2050 – 2300 ₽</strong></li>
+                        <li><span>Сложный рисунок</span> <strong>2050 ₽</strong></li>
+                        <li><span>Детальный многоцветный (топперы, цветы, ягоды и др.)</span> <strong>от 2300 ₽</strong></li>
                     </ul>
                 </div>
                 <div class="price-card">
@@ -122,7 +139,6 @@
         <!-- БЛОК 2 -->
         <section id="fillings-section" class="catalog-section">
             <div class="section-header">
-                <span class="section-tag">Блок 2</span>
                 <h2>Начинки для больших тортов</h2>
                 <p class="section-sub">2500 ₽/кг от 1,5 кг; 2700 ₽ за торт 1 кг. Декор отдельно.</p>
             </div>
@@ -130,31 +146,68 @@
                 <div class="price-card">
                     <h3>Доступны от 1 кг</h3>
                     <ul class="price-list">
-                        <li><span>Молочная девочка <strong>(хит)</strong></span></li>
-                        <li><span>Банановый пай</span></li>
-                        <li><span>Сникерс <strong>(хит)</strong></span></li>
-                        <li><span>Тёмный лес</span></li>
-                        <li><span>Смородиновый</span></li>
-                        <li><span>Кофе-груша</span></li>
-                        <li><span>Открытый медовик</span> <small>(без финишного покрытия; начинка: клубника, вишня, смородина, карамель)</small></li>
-                        <li><span>Ванильные</span> <small>(начинка: вишня, клубника, смородина)</small></li>
-                        <li><span>Шоколадные</span> <small>(начинка: вишня, клубника, смородина)</small></li>
+                        <li><img src="img/milk-girl.jpg" alt="Молочная девочка" class="filling-img"><span>Молочная девочка <strong>(хит)</strong></span></li>
+                        <li><span>Банановый пай <strong>(хит)</strong></span></li>
+                        <li><img src="img/snickers.jpg" alt="Сникерс" class="filling-img"><span>Сникерс <strong>(хит)</strong></span></li>
+                        <li><img src="img/black-forest.jpg" alt="Тёмный лес" class="filling-img"><span>Тёмный лес <strong>(хит)</strong></span></li>
+                        <li><img src="img/currant.jpg" alt="Смородиновый" class="filling-img"><span>Смородиновый</span></li>
+                        <li><img src="img/coffee-pear.jpg" alt="Кофе-груша" class="filling-img"><span>Кофе-груша</span></li>
+                        <li><img src="img/open-honey-cake.jpg" alt="Открытый медовик" class="filling-img"><span>Открытый медовик <small>(без финишного покрытия; начинка: клубника, вишня, смородина, карамель)</small></span></li>
+                        <li><img src="img/vanilla-custom.jpg" alt="Ванильные" class="filling-img"><span>Ванильные <small>(начинка: вишня, клубника, смородина)</small></span></li>
+                        <li><img src="img/chocolate-custom.jpg" alt="Шоколадные" class="filling-img"><span>Шоколадные <small>(начинка: вишня, клубника, смородина)</small></span></li>
                     </ul>
                 </div>
                 <div class="price-card highlight-card">
                     <div class="card-badge-top">Строго от 1,5 кг</div>
-                    <h3>Премиум начинки</h3>
+                    <h3>Начинки от 1,5 кг</h3>
                     <ul class="price-list">
-                        <li><span>Рафаэлло</span></li>
-                        <li><span>Шоколад-маракуйя</span></li>
-                        <li><span>Маковый с вишней</span></li>
-                        <li><span>Шоколадная малина</span></li>
-                        <li><span>Манго-малина</span></li>
-                        <li><span>Лимон-черника</span> <small>(без кислинки)</small></li>
+                        <li><img src="img/raffaello.jpg" alt="Рафаэлло" class="filling-img"><span>Рафаэлло</span></li>
+                        <li><img src="img/chocolate-passionfruit.jpg" alt="Шоколад-маракуйя" class="filling-img"><span>Шоколад-маракуйя</span></li>
+                        <li><img src="img/poppy-cherry.jpg" alt="Маковый с вишней" class="filling-img"><span>Маковый с вишней</span></li>
+                        <li><img src="img/chocolate-raspberry.jpg" alt="Шоколадная малина" class="filling-img"><span>Шоколадная малина</span></li>
+                        <li><img src="img/poppy-mango-raspberry.jpg" alt="Мак-манго-малина" class="filling-img"><span>Мак-манго-малина <small>(*можем убрать мак)</small></span></li>
+                        <li><img src="img/lemon-blueberry.jpg" alt="Лимон-черника" class="filling-img"><span>Лимон-черника <small>(без кислинки)</small></span></li>
                     </ul>
                 </div>
             </div>
+
+            <!-- ПП-начинки (новинка) -->
+            <div class="price-card pp-section-card" style="margin-bottom: 32px;">
+                <div class="card-badge-top">Новинка</div>
+                <h3>ПП-начинки</h3>
+                <p class="card-size-info">Вес строго 1 кг — 2900 ₽ (есть доплаты за декор)</p>
+                <div class="pp-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 16px;">
+                    <div class="pp-item" style="background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 10px;">
+                        <div style="display: flex; gap: 12px; align-items: flex-start;">
+                            <img src="img/pp-strawberry-vanilla.jpg" alt="Клубничная ваниль" class="filling-img">
+                            <div>
+                                <h4 style="font-size: 1.05rem; margin-bottom: 4px;">Клубничная ваниль</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);">КБЖУ на 100 г: 307 / 11 / 25 / 12</p>
+                            </div>
+                        </div>
+                        <details style="font-size: 0.85rem; color: var(--text-muted); cursor: pointer;">
+                            <summary style="font-weight: 600; color: var(--text-main);">Состав</summary>
+                            <p style="margin-top: 6px; line-height: 1.4;">творожный сыр, яйцо, клубника свежезамороженная, эритрит, молоко 1,5%, творог мягкий 5%, шоколад белый без сахара, рисовая мука, кокосовое масло, миндальная мука, пребиосвит, кукурузный крахмал, желатин, сок лимона, альбумин, разрыхлитель, пектин, ксантановая камедь.</p>
+                        </details>
+                    </div>
+                    <div class="pp-item" style="background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 10px;">
+                        <div style="display: flex; gap: 12px; align-items: flex-start;">
+                            <img src="img/pp-milk-slice.jpg" alt="Молочный ломтик" class="filling-img">
+                            <div>
+                                <h4 style="font-size: 1.05rem; margin-bottom: 4px;">Молочный ломтик</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);">КБЖУ на 100 г: 208 / 11 / 14 / 8</p>
+                            </div>
+                        </div>
+                        <details style="font-size: 0.85rem; color: var(--text-muted); cursor: pointer;">
+                            <summary style="font-weight: 600; color: var(--text-main);">Состав</summary>
+                            <p style="margin-top: 6px; line-height: 1.4;">творожный сыр, яйцо, кефир 1%, творог мягкий 5%, эритрит, желатин, шоколад горький без сахара, молоко 1,5%, овсяные отруби, какао, СОМ, кукурузный крахмал, миндальная мука, пребиосвит, разрыхлитель, сода.</p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+
             <div class="packaging-option">
+                <img src="img/premium-packaging.jpg" alt="Премиальная упаковка" class="filling-img" style="width: 80px; height: 80px;">
                 <div class="pkg-icon">🎁</div>
                 <div>
                     <h4>Опция к тортам:</h4>
@@ -167,28 +220,27 @@
         <!-- БЛОК 3 -->
         <section id="desserts-section" class="catalog-section">
             <div class="section-header">
-                <span class="section-tag">Блок 3</span>
                 <h2>Десерты</h2>
                 <p class="section-sub">Сладости и десерты для любого повода.</p>
             </div>
             <div class="desserts-grid">
                 <div class="dessert-card">
-                    <h3>Бенто-стаканы (Cake to go)</h3>
+                    <h3>Бенто-стаканы (Cake to go) <span class="badge-day">День в день</span></h3>
                     <ul class="price-list">
                         <li><span>1 шт</span> <strong>350 ₽</strong></li>
                         <li><span>2 шт</span> <strong>700 ₽</strong></li>
                         <li><span>3 шт</span> <strong>1050 ₽</strong></li>
                         <li><span>4 шт</span> <strong>1300 ₽</strong></li>
                     </ul>
-                    <p class="dessert-note">Рисунок +100 ₽/шт.<br>Бисквит: шок./ван., крем: шок./ван., начинки: клубника, смородина, вишня, банан, карамель, арахис с соленой карамелью.</p>
+                    <p class="dessert-note">Рисунок +100 ₽/шт. Ложечка идет в комплекте.<br>Бисквит: шок./ван., крем: шок./ван., начинки: клубника, смородина, вишня, банан, карамель, арахис с соленой карамелью.</p>
                 </div>
                 <div class="dessert-card">
-                    <h3>Трайфлы</h3>
+                    <h3>Трайфлы <span class="badge-day">День в день</span></h3>
                     <p class="dessert-price-big">350 ₽ / шт</p>
                     <p class="dessert-note">Те же бисквиты, кремы и начинки, что в бенто-стаканах.</p>
                 </div>
                 <div class="dessert-card">
-                    <h3>Капкейки</h3>
+                    <h3>Капкейки <span class="badge-day">День в день</span></h3>
                     <p class="dessert-price-big">250 ₽ / шт</p>
                     <p class="dessert-note">Бисквит: творожный, шоколадный, красный бархат.<br>Начинки: клубника, смородина, вишня, карамель, арахис с соленой карамелью, банан.</p>
                 </div>
@@ -202,7 +254,7 @@
                     <p class="dessert-note">Вкусы: кокос, арахис, банан, манго, клубника, вишня, маракуйя, смородина.</p>
                 </div>
                 <div class="dessert-card">
-                    <h3>Пирожное «Картошка» (ассорти)</h3>
+                    <h3>Пирожное «Картошка» (ассорти) <span class="badge-day">День в день</span></h3>
                     <ul class="price-list">
                         <li><span>3 шт</span> <strong>900 ₽</strong></li>
                         <li><span>6 шт</span> <strong>1800 ₽</strong></li>
@@ -211,7 +263,7 @@
                     <p class="dessert-note">Вкусы: джоли понг, кокос, арахис с карамелью, вишня, смородина, малина.</p>
                 </div>
                 <div class="dessert-card">
-                    <h3>Меренговый рулет</h3>
+                    <h3>Меренговый рулет <span class="badge-day">День в день</span></h3>
                     <ul class="price-list">
                         <li><span>Без оформления</span> <strong>1500 ₽</strong></li>
                         <li><span>С оформлением</span> <strong>от 2000 ₽</strong></li>
@@ -220,7 +272,7 @@
                     <p class="dessert-note">Начинки: клубника, вишня, смородина, манго, маракуйя.</p>
                 </div>
                 <div class="dessert-card">
-                    <h3>Эскимо</h3>
+                    <h3>Эскимо <span class="badge-day">День в день</span></h3>
                     <ul class="price-list">
                         <li><span>Мини (~60г): 4/5/7 шт</span> <strong>750/900/1250 ₽</strong></li>
                         <li><span>Большие (~120-130г): 4/8 шт</span> <strong>1200/2400 ₽</strong></li>
@@ -228,7 +280,7 @@
                     <p class="dessert-note">Шоколадные, ванильные.</p>
                 </div>
                 <div class="dessert-card">
-                    <h3>Леденцы и безе (от 10 шт)</h3>
+                    <h3>Леденцы и безе (от 10 шт) <span class="badge-day">День в день</span></h3>
                     <ul class="price-list">
                         <li><span>Леденцы</span> <strong>50 ₽/шт</strong></li>
                         <li><span>Леденцы с печатью</span> <strong>70 ₽/шт</strong></li>
@@ -265,12 +317,20 @@
                         <p>День в день или накануне после 18:00: <strong>+200 ₽</strong> на бенто/десерты и <strong>+300 ₽</strong> на торты от 1 кг.</p>
                     </div>
                 </div>
+            </div>
+            <div class="notes-grid-bottom">
                 <div class="note-item">
-                    <div class="note-icon">💬</div>
+                    <div class="note-icon">📝</div>
                     <div>
-                        <h3>Заказы в Telegram</h3>
-                        <p>Для заказов и вопросов — только кнопки Telegram.</p>
-                        <a href="https://t.me" target="_blank" class="btn btn-telegram btn-sm">Перейти в Telegram</a>
+                        <h3>Как сделать заказ</h3>
+                        <p>Напишите по номеру <strong>+7 (999) 083-03-80</strong> в любой удобный мессенджер (Telegram, WhatsApp, Max, Instagram), указав: дату, вес, начинку, пожелания по оформлению и цвету (можно прислать фото понравившейся работы). Заказ считается оформленным после внесения предоплаты.</p>
+                    </div>
+                </div>
+                <div class="note-item">
+                    <div class="note-icon">🚚</div>
+                    <div>
+                        <h3>Информация о доставке</h3>
+                        <p>Стоимость доставки — <strong>350 ₽</strong> на любой адрес. Работает с <strong>10:00 до 21:00</strong> в двухчасовом интервале (например, 10:00–12:00, 15:30–17:30). <strong>Важно:</strong> время с 18:00 до 19:00 закрыто для доставок. Для доставки нужен точный адрес (с квартирой) и телефон получателя (если это сюрприз — обязательно предупредить).</p>
                     </div>
                 </div>
             </div>
@@ -288,7 +348,7 @@
             </div>
             <div class="footer-col">
                 <h4>Связь с нами</h4>
-                <a href="https://t.me" target="_blank" class="btn btn-telegram btn-sm">Написать в Telegram</a>
+                <p class="footer-slogan">Заказы принимаются через мессенджеры в шапке сайта</p>
             </div>
             <div class="footer-col corp-col">
                 <h4>Корпоративным клиентам</h4>
@@ -300,6 +360,14 @@
             <p>&copy; 2026 Кондитерская «Небо в шоколаде». Все права защищены.</p>
         </div>
     </footer>
+    <!-- Модальное окно для просмотра фото разрезов -->
+    <div id="image-modal" class="modal-overlay" style="display: none; position: fixed; inset: 0; background: rgba(30, 26, 24, 0.8); z-index: 1000; align-items: center; justify-content: center; padding: 20px;">
+        <div class="modal-content" style="position: relative; max-width: 90%; max-height: 90vh; background: var(--bg-card); border-radius: var(--radius); border: 1px solid var(--border-color); padding: 16px; display: flex; flex-direction: column; align-items: center;">
+            <button id="modal-close" style="position: absolute; top: 12px; right: 12px; background: var(--text-main); color: #fff; border: none; width: 32px; height: 32px; border-radius: 50%; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center;">&times;</button>
+            <img id="modal-img" src="" alt="Увеличенное фото" style="max-width: 100%; max-height: 80vh; object-fit: contain; border-radius: 8px;">
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
