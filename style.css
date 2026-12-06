@@ -738,6 +738,9 @@ body {
 }
 
 @media (max-width: 768px) {
+    html, body {
+        overflow-x: hidden;
+    }
     .hero-title {
         font-size: 2rem;
     }
@@ -746,6 +749,12 @@ body {
     }
     .catalog-section, .notes-card {
         padding: 24px 16px;
+    }
+    .messenger-menu {
+        right: 0;
+        left: auto;
+        width: 220px;
+        max-width: calc(100vw - 32px);
     }
 }
 
