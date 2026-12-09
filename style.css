@@ -407,16 +407,34 @@ body {
     gap: 12px;
 }
 
-.price-list li > span:first-of-type {
-    display: flex;
-    align-items: center;
+.price-card.full-width-card {
+    grid-column: 1 / -1;
+}
+
+.bento-1kg-gallery {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
     gap: 12px;
-    flex-grow: 1;
+    margin-top: 16px;
+}
+
+.bento-1kg-gallery .filling-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    max-width: 140px;
 }
 
 .price-list li:last-child {
     border-bottom: none;
     padding-bottom: 0;
+}
+
+.price-list li > span:first-of-type {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-grow: 1;
 }
 
 .price-list span {
@@ -755,6 +773,9 @@ body {
         left: auto;
         width: 220px;
         max-width: calc(100vw - 32px);
+    }
+    .bento-1kg-gallery {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
