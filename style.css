@@ -322,6 +322,11 @@ body {
     margin-bottom: 32px;
 }
 
+
+.bento-two-cols {
+    grid-template-columns: repeat(2, 1fr);
+}
+
 .price-card {
     background-color: var(--bg-main);
     border: 1px solid var(--border-color);
@@ -773,6 +778,9 @@ body {
         left: auto;
         width: 220px;
         max-width: calc(100vw - 32px);
+    }
+    .bento-two-cols {
+        grid-template-columns: 1fr;
     }
     .bento-1kg-gallery {
         grid-template-columns: repeat(3, 1fr);
